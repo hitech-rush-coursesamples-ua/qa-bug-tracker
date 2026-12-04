@@ -1,0 +1,45 @@
+name: Баг
+description: Дефект — заголовок, кроки, очікуване, фактичне, оточення і доказ.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Заголовок Issue — що зламалося і де, одним рядком. Нижче — по полю на кожну частину баг-репорту.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Кроки
+      description: Нумерований список, одна дія в рядку — від самого початку (вхід, «Скинути мої дані»).
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Очікуване
+      description: Що має бути за вимогою — з номером вимоги (В…).
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Фактичне
+      description: Що показав магазин — написи й суми з екрана дослівно.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Оточення
+      description: Браузер і його версія, операційна система, розмір вікна, версія магазину з підвалу.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Доказ
+      description: Відповідь сервера, текст помилки або рядок журналу — у блоці коду, щоб текст лишився літера в літеру.
